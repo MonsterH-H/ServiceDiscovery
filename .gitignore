@@ -1,0 +1,38 @@
+# ==========================================
+# 🚀 COMPILATION ET SORTIES (Maven)
+# ==========================================
+target/
+*.egg-info/
+.collection/
+
+# ==========================================
+# 💻 LOGS ET FICHIERS TEMPORAIRES
+# ==========================================
+*.log
+logs/
+temp/
+tmp/
+.idea/httpRequests/
+
+# ==========================================
+# 🛠️ IDE - INTELLIJ IDEA (Spécifique)
+# ==========================================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+# ==========================================
+# ⚙️ CONFIGURATIONS ET SECRETS (Optionnel)
+# ==========================================
+# Si tu as des mots de passe sensibles et que tu veux ignorer un fichier spécifique :
+# src/main/resources/application-local.properties
+
+# ==========================================
+# 🐋 DOCKER & SYSTÈME
+# ==========================================
+.DS_Store
+Thumbs.db
+.docker/

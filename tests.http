@@ -1,0 +1,106 @@
+### ====================================================================
+### MICROSERVICE : STUDENTS (Port supposé : 8081)
+### ====================================================================
+
+# @name Créer un nouvel étudiant (Cours ID 1)
+POST http://localhost:8081/api/students
+Content-Type: application/json
+
+{
+  "firstName": "Handy",
+  "lastName": "Tsoka",
+  "email": "handy.tsoka@estem.ma",
+  "courseId": 1
+}
+
+###
+
+# @name Récupérer tous les étudiants
+GET http://localhost:8081/api/students
+Accept: application/json
+
+###
+
+# @name Récupérer l'étudiant par son ID (Renvoie l'entité Student brute de la BDD)
+GET http://localhost:8081/api/students/1
+Accept: application/json
+
+###
+
+# @name Récupérer les étudiants inscrits au cours 1
+GET http://localhost:8081/api/students/course/1
+Accept: application/json
+
+###
+
+# @name Mettre à jour l'étudiant 1
+PUT http://localhost:8081/api/students/1
+Content-Type: application/json
+
+{
+  "firstName": "Handy Christ",
+  "lastName": "Peme Tsoka",
+  "email": "handy.tsoka@estem.ma",
+  "courseId": 1
+}
+
+###
+
+# @name Supprimer l'étudiant 1
+DELETE http://localhost:8081/api/students/1
+
+
+### ====================================================================
+### MICROSERVICE : COURSES (Port supposé : 8082)
+### ====================================================================
+
+# @name Créer un nouveau cours
+POST http://localhost:8082/api/courses
+Content-Type: application/json
+
+{
+  "title": "Architecture Microservices avec Spring Boot 4",
+  "description": "Apprendre Eureka, OpenFeign et PostgreSQL",
+  "durationHours": 40
+}
+
+###
+
+# @name Récupérer tous les cours
+GET http://localhost:8082/api/courses
+Accept: application/json
+
+###
+
+# @name Récupérer un cours par son ID
+GET http://localhost:8082/api/courses/1
+Accept: application/json
+
+###
+
+# @name Rechercher un cours par titre (Contient 'Spring')
+GET http://localhost:8082/api/courses/search?title=Spring
+Accept: application/json
+
+###
+
+# @name Communication OpenFeign : Récupérer les étudiants du cours 1 depuis le service Courses
+GET http://localhost:8082/api/courses/1/students
+Accept: application/json
+
+###
+
+# @name Mettre à jour le cours 1
+PUT http://localhost:8082/api/courses/1
+Content-Type: application/json
+
+{
+  "title": "Architecture Microservices Expert",
+  "description": "Maîtrise complète de Spring Cloud 2025/2026",
+  "durationHours": 50
+}
+
+###
+
+# @name Supprimer le cours 1
+DELETE http://localhost:8082/api/courses/1
