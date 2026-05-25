@@ -3,26 +3,26 @@
 ### ====================================================================
 
 # @name Créer un nouvel étudiant (Cours ID 1)
-POST http://localhost:8081/api/students
+POST http://localhost:9999/api/students
 Content-Type: application/json
 
 {
-  "firstName": "Handy",
-  "lastName": "Tsoka",
-  "email": "handy.tsoka@estem.ma",
-  "courseId": 1
+  "firstName": "aaa",
+  "lastName": "Tsoka peme",
+  "email": "handypeme.tsoka@estem.ma",
+  "courseId": 2
 }
 
 ###
 
 # @name Récupérer tous les étudiants
-GET http://localhost:8081/api/students
+GET http://localhost:9999/api/students
 Accept: application/json
 
 ###
 
 # @name Récupérer l'étudiant par son ID (Renvoie l'entité Student brute de la BDD)
-GET http://localhost:8081/api/students/1
+GET http://localhost:9999/api/students/3
 Accept: application/json
 
 ###

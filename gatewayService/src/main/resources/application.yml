@@ -1,0 +1,17 @@
+spring:
+  cloud:
+    gateway:
+      server:
+        webmvc:
+          routes:
+            # Route vers le service Students (lb:// = Load Balancer via Eureka)
+            - id: students-route
+              uri: lb://students
+              predicates:
+                - Path=/api/students/**
+
+            # Route vers le service Courses
+            - id: courses-route
+              uri: lb://courses
+              predicates:
+                - Path=/api/courses/**
